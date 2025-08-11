@@ -40,7 +40,7 @@ A professional, multilingual Discord bot powered by local AI models. Supports 15
 
 **Vladyslav Tymchenko**  
 Python Beginner | Telegram Bot Developer  
-📫 [LinkedIn](#)
+📫 [LinkedIn](https://www.linkedin.com/in/vladyslav-tymchenko-6686bb311/)
 
 ---
 
